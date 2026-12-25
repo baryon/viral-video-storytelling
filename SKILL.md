@@ -18,6 +18,7 @@ description: >-
 ## Hard Rule (Non-Bypassable Gate)
 
 **NEVER start recording, generating AI video clips, editing, rendering, or publishing a video until the script passes ALL 5 stages below.**
+*(For video game or software promos, run `indie-game-positioning` (`~/.agents/skills/indie-game-positioning/SKILL.md`) first: pick **ONE** mechanic wedge — never a multi-feature tour — anchor on a familiar genre + 1 rule-breaking twist, prove it visually in 3 silent seconds without cursor clutter, and ensure viewers who click can experience that exact hook within 60 seconds.)*
 
 1. Visual polish alone does NOT create likes, shares, or views. A cinematic 4K product demo with flat storytelling gets 200 views and 0 likes.
 2. Before any video production tool runs, fill out the **5-Stage Gate Card** (below) for the specific video.
